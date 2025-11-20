@@ -1,0 +1,42 @@
+html{
+    background-color: beige;
+}
+h1{
+    text-align: center;
+}
+.cont{
+    font-size: 20px;
+    padding: 30px;
+}
+.cont a{
+    text-decoration: none;
+    color: black;
+}
+.cont p{
+    padding: 10px;
+    background-color: rgb(238, 209, 91);
+    width: 120px;
+    border-radius: 20px;
+    text-align: center;
+    justify-self: center;
+}
+.myLink{
+    padding: 10px;
+    background-color: rgb(238, 209, 91);
+    width: 120px;
+    border-radius: 20px;
+    text-align: center;
+    justify-self: center;
+}
+.myLink a{
+    text-decoration: none;
+    color: black;
+}
+.container{
+    text-align: center;
+    padding: 15px;
+    
+}
+.message{
+    
+}

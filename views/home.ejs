@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+<body>
+    <h1><%= title %></h1>
+    <div class="myLink"><a href="/new">Create New Message</a></div>
+    <% messages.forEach(function(message,index){ %>
+        <div class="container">
+        <div class="message">User:<%= message.user %></div>
+        <div class="message">Message:<%= message.text %></div>
+        <div class="message">Time:<%= message.added %></div>
+        <a href="/shows/<%= index %>">Show detail</a>
+        </div>
+    <%});%>
+</body>
+</html>
