@@ -8,10 +8,10 @@
 </head>
 <body>
     <div class="cont">
-        <div>Written By: <%=message[id].user %></div>
-        <div>Message: <%=message[id].text %></div>
-        <div>Added at time: <%=message[id].added %></div>
-        <p><a href="/">Back</a></p>
+        <div>Written By: <%=message.user_name %></div>
+        <div>Message: <%=message.text %></div>
+        <div>Added at time: <%=message.added.toLocaleString() %></div>
+        <p><a href="/">Back to home</a></p>
     </div>
     
 </body>

@@ -1,23 +1,42 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>New Message Form</title>
     <link rel="stylesheet" href="/styles/style.css">
 </head>
 <body>
     <h1>New Message Form!!!</h1>
+    
+    <% if (locals.errors && locals.errors.length > 0) { %>
+        <div style="color: red; background: #ffeeee; padding: 10px; margin: 10px 0; border: 1px solid red;">
+            <h3>⚠️ Please Fix These Errors:</h3>
+            <ul>
+                <% locals.errors.forEach(function(error) { %>
+                    <li><%= error.msg || error %></li>
+                <% }); %>
+            </ul>
+        </div>
+    <% } %>
+    
     <form method="POST" action="/new">
-        <label>Author's Name:
-            <input type="text" name="authorName">
-            
-        </label>
-         <label>Message:
-            <input type="text" name="messageText">
-            
-        </label>
+        <div>
+            <label>Author's Name:</label>
+            <input type="text" name="authorName" value="<%= locals.oldUser || '' %>" required>
+        </div>
+        
+        <div>
+            <label>Message:</label>
+            <textarea name="messageText" rows="4" required><%= locals.oldText || '' %></textarea>
+        </div>
+        
         <button type="submit">Submit</button>
     </form>
+    
+    <br>
+    <a href="/">← Back to Messages</a>
 </body>
 </html>
