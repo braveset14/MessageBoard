@@ -22,4 +22,4 @@ async function setUpDatabase() {
         await pool.end();
     }
 }
-setUpDatabase();
+module.exports=setUpDatabase;

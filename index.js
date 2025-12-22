@@ -3,8 +3,9 @@ const path=require('path');
 const {body,validationResult}=require('express-validator');
 const app=express();
 const db=require('./db');
+const setUpDatabase=require('./set-up');
 
-
+setUpDatabase();
 app.set('views',path.join(__dirname,'views'));
 app.set('view engine', 'ejs'); 
 app.use(express.urlencoded({ extended: true }));
